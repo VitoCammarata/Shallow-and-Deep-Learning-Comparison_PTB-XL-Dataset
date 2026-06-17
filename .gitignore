@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data and files
+checkpoints/
+dataset/
+results/
+example_physionet.py
